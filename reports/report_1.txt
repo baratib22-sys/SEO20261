@@ -1,0 +1,8 @@
+=== Progress Report ===
+Project : Website 7266
+Dates   : 2026-01-01 -> 2026-03-01
+Budget  : 5000.0
+Progress: 50.0% (In Progress)
+Tasks (2):
+ - [Done] Design database (priority High, due 2026-02-01, member 4)
+ - [To Do] Write code (priority Mid, due 2026-02-20, member 4)
